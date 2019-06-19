@@ -1,0 +1,3 @@
+Installer
+
+https://marketplace.visualstudio.com/items?itemName=VisualStudioPlatformTeam.VisualStudio2019ColorThemeEditor
